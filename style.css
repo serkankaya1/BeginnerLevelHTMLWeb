@@ -1,0 +1,135 @@
+body {
+    color: gray;
+    background-color: black;
+}
+
+.top-menu {
+    background-color: black;
+    width: 10000px;
+    height: 100px;
+}
+
+.logo {
+    margin-left: 100px;
+    float: left;
+    background-color: black;
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+}
+
+.menu-p {
+    text-align: center;
+    size: 22px;
+    position: absolute 200;
+    color: gray;
+}
+
+.sign-up {
+    margin-left: 1500px;
+    float: left;
+    background-color: black;
+    width: auto;
+    height: auto;
+    margin-top: 0px;
+}
+
+.box-1 {
+    background: url(bannerbg.jpg);
+    width: auto;
+    height: 75px;
+}
+
+.box-2 {
+    background: url(bannerbg.jpg);
+    width: auto;
+    height: 500px;
+}
+
+.box-3 {
+    float: left;
+    width: 600px;
+    height: 200px;
+    margin-left: 100px;
+
+}
+
+.fte{
+    font-size: 18px;
+}
+
+.banner-jpg {
+    margin-left: 150px;
+    width: auto;
+    height: 500px;
+}
+
+.content {
+    background: url(contentbg.jpg);
+    width: auto;
+    height: 500px;
+    font-size: 18px;
+}
+
+.content-box {
+    float: left;
+    width: 300px;
+    height: 300px;
+    margin-left: 200px;
+}
+
+.content-continue {
+    color: orangered;
+    font-size: 22px;
+}
+
+.content-img {
+    margin-top: 50px;
+}
+
+footer {
+    background: url(footerbg.png);
+}
+
+.fmenu {
+    float: left;
+    color: gray;
+}
+
+a{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    margin-left: 100px;
+    border: solid 0;
+    margin-top: 100px;
+    text-decoration: none;
+}
+
+
+
+.hr-1{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    color: gray;
+    background-color: gray;
+    border: solid 1 gray;
+}
+
+.alt {
+    background: url(contentbg.jpg);
+    width: 2000px;
+    height: 350px;
+}
+
+.fc-img{
+    width: 600px;
+    height: 200px;
+}
+
+.flogo{
+    width: auto;
+    height: 30px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
